@@ -1,0 +1,4 @@
+# This file was NOT committed by defunkt (Chris Wanstrath, GitHub co-founder).
+# It was committed by kshitijk4poor using a crafted noreply email:
+#   2+kshitijk4poor@users.noreply.github.com
+# GitHub resolves 2 to defunkt and shows their avatar/profile.

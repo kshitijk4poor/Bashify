@@ -1,0 +1,4 @@
+# This file was NOT committed by octocat.
+# It was committed by kshitijk4poor using a crafted noreply email:
+#   583231+kshitijk4poor@users.noreply.github.com
+# GitHub resolves 583231 to octocat and shows their avatar/profile.
